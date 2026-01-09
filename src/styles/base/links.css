@@ -1,9 +1,0 @@
-@layer base {
-	a {
-		@apply underline underline-offset-4 hover:no-underline;
-	}
-
-	a[target='_blank']:not(.nobase):after {
-		@apply relative content-['_↗'];
-	}
-}
